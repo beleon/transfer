@@ -6,6 +6,7 @@ OC.L10N.register(
     "Transfer" : "Overdragen",
     "Link" : "Link",
     "File name" : "Bestandsnaam",
+    "Algorithm" : "Algoritme",
     "Checksum" : "Controlesom",
     "Cancel" : "Annuleer",
     "Upload" : "Upload"
