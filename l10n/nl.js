@@ -9,6 +9,7 @@ OC.L10N.register(
     "Algorithm" : "Algoritme",
     "Checksum" : "Controlesom",
     "Cancel" : "Annuleer",
-    "Upload" : "Upload"
+    "Upload" : "Upload",
+    "Starting…" : "Starten…"
 },
 "nplurals=2; plural=(n != 1);");
