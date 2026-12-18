@@ -10,6 +10,7 @@ OC.L10N.register(
     "Algorithm" : "Algoritmoa",
     "Checksum" : "Egiaztapeneko batura",
     "Cancel" : "Cancel",
-    "Upload" : "Igo"
+    "Upload" : "Igo",
+    "Starting…" : "Hasten…"
 },
 "nplurals=2; plural=(n != 1);");
