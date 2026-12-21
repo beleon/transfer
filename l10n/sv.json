@@ -4,7 +4,7 @@
     "Transfer of {url} failed ({reason})" : "Överföringen av {url} misslyckades ({reason})",
     "Transfer of {url} failed because its checksum did not match" : "Överföringen av {url} misslyckades eftersom kontrollsumman inte stämde",
     "Transfer of {url} was cancelled" : "Överföringen av {url} avbröts",
-    "Transfer of {url} was blocked because it uses a restricted address" : "Överföringen av {url} blockerades eftersom den använder en adress som inte tillåts",
+    "Transfer of {url} was blocked because it uses a restricted address" : "Överföringen av {url} blockerades eftersom adressen är begränsad.",
     "the remote server responded with status %s" : "fjärrservern svarade med status %s",
     "the remote server could not be reached" : "det gick inte att nå fjärrservern",
     "the target folder does not exist" : "målmappen finns inte",
@@ -19,7 +19,7 @@
     "An upload by link was successful" : "En uppladdning via länk lyckades",
     "Transfer" : "Överföring",
     "Add a file to Nextcloud from a web link." : "Lägg till en fil i Nextcloud från en länk.",
-    "\"Upload by link\" functionality for Nextcloud. Transfer files\n                using the full bandwidth available to your server. Avoid the need to\n                leave your own device online to finish an upload." : "\"Ladda upp via länk\" för Nextcloud. Överför filer\n                med hela den bandbredd som är tillgänglig för servern. Du behöver inte\n                lämna din egen enhet ansluten för att slutföra en uppladdning.",
+    "\"Upload by link\" functionality for Nextcloud. Transfer files\n                using the full bandwidth available to your server. Avoid the need to\n                leave your own device online to finish an upload." : "Funktionen ”Ladda upp via länk” för Nextcloud överför filer\n                med hela den bandbredd som är tillgänglig för servern. Du behöver inte\n                hålla din egen enhet ansluten för att slutföra en uppladdning.",
     "Link" : "Länk",
     "File name" : "Filnamn",
     "Verify checksum" : "Verifiera kontrollsumma",
@@ -43,7 +43,7 @@
     "The transfer is queued and will begin processing soon." : "Överföringen har köats och börjar behandlas snart.",
     "The transfer could not be queued." : "Det gick inte att köa överföringen.",
     "No active transfers." : "Inga aktiva överföringar.",
-    "Progress tracking requires Redis or Memcached. See the Nextcloud documentation for setup instructions." : "Förloppsspårning kräver Redis eller Memcached. Installationsanvisningar finns i Nextcloud-dokumentationen.",
+    "Progress tracking requires Redis or Memcached. See the Nextcloud documentation for setup instructions." : "Spårning av förloppet kräver Redis eller Memcached. Installationsanvisningar finns i Nextcloud-dokumentationen.",
     "Active file transfers from URLs." : "Aktiva filöverföringar från URL:er.",
     "Checking..." : "Kontrollerar …"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
