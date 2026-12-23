@@ -1,5 +1,7 @@
 { "translations": {
     "Files" : "Fail-fail",
+    "Transfer" : "Pindahkan",
+    "Checksum" : "Hasil tambah semak",
     "Cancel" : "Cancel",
     "Upload" : "Muat naik"
 },"pluralForm" :"nplurals=1; plural=0;"

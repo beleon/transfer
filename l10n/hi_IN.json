@@ -1,0 +1,7 @@
+{ "translations": {
+    "Files" : "फ़ाइलें",
+    "Transfer" : "स्थानांतरित करें",
+    "Checksum" : "चेकसम",
+    "Cancel" : "Cancel"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}
